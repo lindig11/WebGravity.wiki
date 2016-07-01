@@ -5,7 +5,7 @@ Table of Contents
 -
 + [Installation](#installation)
 + [The Two Dimensional Use Case](#the-two-dimensional-use-case) 
-+ [Example Usage - TwoDimensionalTilt](#example-usage-twodimensionaltilt) 
++ [Example Usage](#example-usage) 
 + [Options](https://github.com/lindig11/TiandTa/wiki/Options) 
 
 ## Installation
@@ -40,7 +40,7 @@ plugin.TwoDimensionalTilt(indicatorClassName, container, moveType, tap, elements
 | Tap                | Specifies if tilting is enabled at all times (null), on tap (true), or only active when not touching the screen (false). | Boolean or null.     |
 | Callback           | Developer defined callback function. Executed upon overlap with one of the elements.                                       | Function                     |
 
-## Example Usage - TwoDimensionalTilt
+## Example Usage
 
 Used when an object should move within a specified (two dimensional) area. In the example, the movable object can interact with fix positioned elements. In the example, upon overlap that element turns green, on exit it turns yellow.
 
