@@ -6,7 +6,7 @@ Table of Contents
 + [Installation] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#installation)
 + [The Two Dimensional Use Case] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#the-three-use-cases) 
 + [Example Usage - TwoDimensionalTilt] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#example-usage-twodimensionaltilt) 
-+ [Options] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/options) 
++ [Options] (https://github.com/lindig11/TiandTa/wiki/Options) 
 
 ## Installation
 Include the script somewhere in your webpage. Within the **<head>** is recommended.
