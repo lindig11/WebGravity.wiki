@@ -3,9 +3,9 @@ Tilt-And-Tap JavaScript Plugin
 
 Table of Contents
 -
-+ [Installation] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#installation)
-+ [The Two Dimensional Use Case] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#the-three-use-cases) 
-+ [Example Usage - TwoDimensionalTilt] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#example-usage-twodimensionaltilt) 
++ [Installation] (https://github.com/lindig11/TiandTa/wiki/home#installation)
++ [The Two Dimensional Use Case] (https://github.com/lindig11/TiandTa/wiki/home#the-three-use-cases) 
++ [Example Usage - TwoDimensionalTilt] (https://github.com/lindig11/TiandTa/wiki/home#example-usage-twodimensionaltilt) 
 + [Options] (https://github.com/lindig11/TiandTa/wiki/Options) 
 
 ## Installation
