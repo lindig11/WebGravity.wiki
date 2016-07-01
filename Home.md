@@ -3,7 +3,7 @@ Tilt-And-Tap JavaScript Plugin
 
 Table of Contents
 -
-+ [Installation] (https://github.com/lindig11/TiandTa/wiki/home#installation)
++ [Installation](https://github.com/lindig11/TiandTa/wiki/home#installation)
 + [The Two Dimensional Use Case] (https://github.com/lindig11/TiandTa/wiki/home#the-three-use-cases) 
 + [Example Usage - TwoDimensionalTilt] (https://github.com/lindig11/TiandTa/wiki/home#example-usage-twodimensionaltilt) 
 + [Options] (https://github.com/lindig11/TiandTa/wiki/Options) 
