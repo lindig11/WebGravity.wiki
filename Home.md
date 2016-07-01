@@ -4,8 +4,7 @@ Tilt-And-Tap JavaScript Plugin
 Table of Contents
 -
 + [Installation] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#installation)
-+ [The Three Use Cases] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#the-three-use-cases)
-+ [Example Usage - SliderGallery] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#example-usage-slidergallery) 
++ [The Two Dimensional Use Case] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#the-three-use-cases) 
 + [Example Usage - TwoDimensionalTilt] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/home#example-usage-twodimensionaltilt) 
 + [Options] (https://eday.inf.ethz.ch/canandre/TiltAndTap/wikis/options) 
 
@@ -16,33 +15,18 @@ Include the script somewhere in your webpage. Within the **<head>** is recommend
 <script src="/path/to/tiltandtap.js"></script>
 ```
 
-You can find the plugin [here] (https://eday.inf.ethz.ch/canandre/TiltAndTap/blob/master/BA_TaT_Canandre/TiltAndTap_Plugin/Tat_OneFile.js).
-## The Three Use Cases
+## The Two Dimensional Use Case
 
-The plugin can set up three very generic use cases. One is used for an application that wants to move an object in two dimensions. We call that object **indicator** (red ball in the first image below). The other two are one-dimensional and assume that there are several elements to scroll through. The difference between them is that one does have an additional slider (middle and right image below). The slider usually contains a movable object, too (also called **indicator**, black line in the third image). We call the three use cases as follows:
+The plugin can be used for an application that wants to move an object in two dimensions. We call that object **indicator** (red ball in the first image below). Other static elements may be present. The indicator can trigger a callback by entering or leaving those elements. We call this use case **TwoDimensionalTilt**.
 
-+ TwoDimensionalTilt
-+ Gallery
-+ SliderGallery
-
-<img src="https://eday.inf.ethz.ch/canandre/TiltAndTap/uploads/944bb262d7e4dd158fb3de4402038b00/Initially.png" width="200" />
-<img src="https://eday.inf.ethz.ch/canandre/TiltAndTap/uploads/b5372c32f11a5beed215388b47693c79/YellowBorder_-_Copy.png" width="200" />
-<img src="https://eday.inf.ethz.ch/canandre/TiltAndTap/uploads/8ddaebcb57a89809de5b09f5c8e6ccb4/YellowBorder.png" width="200" />
-
-</br>  
-The three methods that have to be used look as follows:
+ 
+The setup looks as follows:
 
 ```javascript
 var plugin = new TiltAndTap();
 
-//For TwoDimensionalTilt
+//TwoDimensionalTilt
 plugin.TwoDimensionalTilt(indicatorClassName, container, moveType, tap, elements, onEnter_callback, onExit_callback);
-
-//For Gallery
-plugin.Gallery(gallery, moveType, callback, tap);
-
-//For SliderGallery
-plugin.SliderGallery(indicatorClassName, container, gallery, moveType, callback, tap);
 ```
 
 #### Table explaining parameters
@@ -50,11 +34,11 @@ plugin.SliderGallery(indicatorClassName, container, gallery, moveType, callback,
 | **Parameter Name**     | **Description**                                                                                                              | **Type**                 |
 |--------------------|--------------------------------------------------------------------------------------------------------------------------|----------------------|
 | indicatorClassName | A string that defines the style of the indicator. Can also be of type dictionary.                                        | "string" or { ... }  |
-| container/gallery  | Container says where the indicator resides in. Gallery is the parent of the scrollable elements.                         | DOM-Object           |
-| elements           | Array of elements that the indicator can interact with (Ball2D exclusive)                                                | Array of DOM-Objects |
+| container| Container says where the indicator resides in.  | DOM-Object           |
+| elements           | Array of elements that the indicator can interact with.                                               | Array of DOM-Objects |
 | MoveType           | Specifies movement type and several options. Look at examples or Option page for details.                                | Object               |
 | Tap                | Specifies if tilting is enabled at all times (null), on tap (true), or only active when not touching the screen (false). | Boolean or null.     |
-| Callback           | Developer defined callback function. Executed upon interaction or image selection.                                       | Function                     |
+| Callback           | Developer defined callback function. Executed upon overlap with one of the elements.                                       | Function                     |
 ## Example Usage - SliderGallery
 
 Used when scrolling through several elements is desired and a Slider should serve for visual support as well as allow for interaction, i.e. image selection. In this example, an interaction - or selection - colors the selected image in green.
