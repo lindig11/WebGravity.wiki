@@ -4,9 +4,9 @@ Tilt-And-Tap JavaScript Plugin
 Table of Contents
 -
 + [Installation](#installation)
-+ [The Two Dimensional Use Case] (#the-two-dimensional-use-case) 
-+ [Example Usage - TwoDimensionalTilt] (#example-usage-twodimensionaltilt) 
-+ [Options] (https://github.com/lindig11/TiandTa/wiki/Options) 
++ [The Two Dimensional Use Case](#the-two-dimensional-use-case) 
++ [Example Usage - TwoDimensionalTilt](#example-usage-twodimensionaltilt) 
++ [Options](https://github.com/lindig11/TiandTa/wiki/Options) 
 
 ## Installation
 Include the script somewhere in your webpage. Within the **<head>** is recommended.
