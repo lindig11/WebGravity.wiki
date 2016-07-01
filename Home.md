@@ -17,7 +17,7 @@ Include the script somewhere in your webpage. Within the **<head>** is recommend
 
 ## The Two Dimensional Use Case
 
-The plugin can be used for an application that wants to move an object in two dimensions. We call that object **indicator** (red ball in the first image below). Other static elements may be present. The indicator can trigger a callback by entering or leaving those elements. We call this use case **TwoDimensionalTilt**.
+The plugin can be used for an application that wants to move an object in two dimensions. We call that object **indicator**. Other static elements may be present. The indicator can trigger a callback by entering or leaving those elements. We call this use case **TwoDimensionalTilt**.
 
  
 The setup looks as follows:
