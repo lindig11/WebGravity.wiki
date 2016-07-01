@@ -39,59 +39,6 @@ plugin.TwoDimensionalTilt(indicatorClassName, container, moveType, tap, elements
 | MoveType           | Specifies movement type and several options. Look at examples or Option page for details.                                | Object               |
 | Tap                | Specifies if tilting is enabled at all times (null), on tap (true), or only active when not touching the screen (false). | Boolean or null.     |
 | Callback           | Developer defined callback function. Executed upon overlap with one of the elements.                                       | Function                     |
-## Example Usage - SliderGallery
-
-Used when scrolling through several elements is desired and a Slider should serve for visual support as well as allow for interaction, i.e. image selection. In this example, an interaction - or selection - colors the selected image in green.
-
-#### HTML
-```html
-<div id="viewport">
-    <div id="gallery">
-        <div class="image">
-        ....
-        <div class="image">
-    </div>
-</div>
-<div id="slider">
-</div>
-```
-
-#### JavaScript
-```javascript
-var plugin = new TiltAndTap();
-
-var slider = document.getElementById("slider");
-var gallery = document.getElementById("gallery");
-
-var callback = function(selectedImage) {
-    selectedImage.style["background-color"] = "green";
-};
-
-var moveType =
-    {
-        name: "staticAccelerationMove" //movement type
-        direction: "horizontal" //scrolling direction
-        imageSelector: "viewportMap" //image selection type
-        moveParallel: false //specify if tilt = scrolling direction or contrary
-        settings: {
-            moveData: {
-                speed: 5, //initial speed (in px per interval)
-                acceleration: 0.5
-            },
-            zone: {
-                type: "angles" //movement initiated by surpassing a certain tilt-angle
-                horizontal: [-20,20] //specify minimum angles at which movement is triggered
-            }
-        }
-    };
-
-var tap = true; //continuous tap required to enable movement
-var cssClassName = "my_indicator" //defines the styling of the indicator in the slider
-
-plugin.SliderGallery(cssClassName, slider, gallery, moveType, callback, tap);
-```
-
-### DEMO **TODO**
 
 ## Example Usage - TwoDimensionalTilt
 
