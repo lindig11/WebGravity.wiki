@@ -6,7 +6,8 @@ Table of Contents
 + [Installation](#installation)
 + [The Two Dimensional Use Case](#the-two-dimensional-use-case) 
 + [Example Usage](#example-usage) 
-+ [Options](https://github.com/lindig11/TiandTa/wiki/Options) 
++ [Options](https://github.com/lindig11/TiandTa/wiki/Options)
++ [Demos](#demos)
 
 ## Installation
 Include the script somewhere in your webpage. Within the **<head>** is recommended.
@@ -90,4 +91,9 @@ var moveType =
 plugin.TwoDimensionalTilt(cssClassName, container, moveType, tap, elements, onEnter_callback, onExit_callback);
 ```
 
-### DEMO **TODO**
+
+## Demos
+
++ [BalanceBoard](https://silversilence.github.io/?movement=balanceBoard)
++ [ConstantSpeed](https://silversilence.github.io/?movement=constantMove)
++ [MappedContainer](https://silversilence.github.io/?movement=mappedContainer)
