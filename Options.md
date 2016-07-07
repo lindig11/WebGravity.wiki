@@ -31,6 +31,7 @@ There are four types of acceleration. One is **_static_** and does not care abou
 | dynamicAcceleration | Device Acceleration is continuously added to velocity.  | Yes |
 | balanceBoardMove    | The device serves as a board and the movable object is a ball on it. Tilting the device more will make the object move faster. The angle serves as velocity, so technically, the ball does not accelerate. | No |
 | mappedContainer     | Each orientation of the device corresponds to a position inside the container. There is a direct mapping of the zone intervals onto the width and height of the container. | No |
+| ...| _Wiki under construction_| _-_ |
 
 ### MoveType Parameter in 2D  
 
