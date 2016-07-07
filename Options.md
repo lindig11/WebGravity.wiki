@@ -16,7 +16,7 @@ In those cases, the slightest offset from the initial position triggers movement
 
 ## About AccelerationTypes
 
-There are four types of acceleration. One is **_static_** and does not care about device acceleration. It is used in **staticAccelerationMove** and it is continuously applied to the velocity for as long as we are outside the zone. The others are taken from device-motion events which we use in **dynamicAccelerationMove**. Their types and are called:
+There are four types of acceleration. One is **_static_** and does not care about device acceleration. It is used in **staticAccelerationMove** and it is continuously applied to the velocity for as long as we are outside the zone. The others are taken from device-motion events which we use in **dynamicAccelerationMove**. Their types are called:
 + [acceleration] (https://developer.mozilla.org/en-US/docs/Web/API/DeviceMotionEvent/acceleration)
 + [accelerationIncludingGravity] (https://developer.mozilla.org/en-US/docs/Web/API/DeviceMotionEvent/accelerationIncludingGravity)
 + [rotationRate] (https://developer.mozilla.org/en-US/docs/Web/API/DeviceMotionEvent/rotationRate)
