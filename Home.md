@@ -1,4 +1,4 @@
-WebGravity - JavaScript Plugin
+Tilt-and-Tap 2.0- JavaScript Plugin
 =
 
 Table of Contents
